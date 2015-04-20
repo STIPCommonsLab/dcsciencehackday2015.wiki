@@ -8,6 +8,6 @@ How to create a new Lightning Talk on website
 How to maintain your session!
 ===================================
 1. Create a new issue within the [primary issue tracker](https://github.com/STIPCommonsLab/dcsciencehackday2015/issues) e.g. follow the above steps! Your Lightining will automatically appear on the project website.
-2. Ask @STIPCommonslab to [create a new Lightning Talk](https://github.com/STIPCommonsLab?tab=repositories)
+2. Ask @STIPCommonsLab to [create a new Lightning Talk](https://github.com/STIPCommonsLab?tab=repositories)
 3. Use that repository for uploading all code for that Lightning Talk
 4. Use the repository wiki for documentation for that Lightning Talk
