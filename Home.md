@@ -3,7 +3,7 @@ How to create a new Lightning Talk on website
 
 1. Create an issue on [GitHUB Issue Page](https://github.com/STIPCommonsLab/dcsciencehackday2015/issues/)
 2. Label the issue as a "Proposed Lightning Talk" and select another descriptive tag as necessary.
-3. Check the website in [sessions section](http://openglobe.github.io/myamerica-devsummit/#sessions), your session should be added automatically. 
+3. Check the website in [sessions section](http://stipcommonslab.github.io/dcsciencehackday2015/#Sessions), your session should be added automatically. 
 
 How to maintain your session!
 ===================================
